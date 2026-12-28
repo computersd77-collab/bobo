@@ -12,34 +12,34 @@
     }
   },
   "colorDict": {
-  "c_choco": "6c4b42",
-  "c_olive": "d4de61",
-  "c__pink": "f6bdd0",
-  "c_karda": "ffef42",
-  "c_veron": "ff8ef5",
-  "c___red": "eb4243",
-  "c__blue": "0049c0",
-  "c_green": "009b3a",
-  "c__gold": "ffce03",
-  "c_black": "606060",
-  "c_white": "ffffff",
-  "c_azure": "3196f0",
-  "c__cyan": "58c4f5",
-  "c__emer": "31a79b",
-  "c_grass": "83c13b",
-  "c_ivory": "fedeb5",
-  "c_ocean": "26c6da",
-  "c__orng": "fca637",
-  "c_blood": "fc714a",
-  "c__yllw": "feec64",
-  "c__ruby": "f44336",
-  "c__card": "ec4243",
-  "c__prpl": "7042ba",
-  "c__dsky": "22a8f5",
-  "c___vio": "8760c7",
-  "c_a_tm2_A": "ff6944",
-  "c_a_tm2_B": "18d2f2"
-},
+    "c_choco": "6c4b42",
+    "c_olive": "d4de61",
+    "c__pink": "f6bdd0",
+    "c_karda": "ffef42",
+    "c_veron": "ff8ef5",
+    "c___red": "eb4243",
+    "c__blue": "0049c0",
+    "c_green": "009b3a",
+    "c__gold": "ffce03",
+    "c_black": "606060",
+    "c_white": "ffffff",
+    "c_azure": "3196f0",
+    "c__cyan": "58c4f5",
+    "c__emer": "31a79b",
+    "c_grass": "83c13b",
+    "c_ivory": "fedeb5",
+    "c_ocean": "26c6da",
+    "c__orng": "fca637",
+    "c_blood": "fc714a",
+    "c__yllw": "feec64",
+    "c__ruby": "f44336",
+    "c__card": "ec4243",
+    "c__prpl": "7042ba",
+    "c__dsky": "22a8f5",
+    "c___vio": "8760c7",
+    "c_a_tm2_A": "ff6944",
+    "c_a_tm2_B": "18d2f2"
+  },
   "regionDict": {
     "G0": {
       "texture": "T0",
@@ -1667,7 +1667,7 @@
     }
   ],
   "skinUnknown": {
-    "prime": "fedeb5",
+    "prime": "c_ivory",
     "base": [
       "B6"
     ],
@@ -1678,7 +1678,7 @@
   "skinArrayDict": [
     {
       "id": 0,
-      "prime": "26c6da",
+      "prime": "c_ocean",
       "base": [
         "B7",
         "B7",
@@ -1694,7 +1694,7 @@
     },
     {
       "id": 1,
-      "prime": "58c4f5",
+      "prime": "c__cyan",
       "base": [
         "B3",
         "B3",
@@ -1712,7 +1712,7 @@
     },
     {
       "id": 2,
-      "prime": "8760c7",
+      "prime": "c___vio",
       "base": [
         "Bh",
         "Bh",
@@ -1730,7 +1730,7 @@
     },
     {
       "id": 3,
-      "prime": "feec64",
+      "prime": "c__yllw",
       "base": [
         "Bc",
         "Bc",
@@ -1748,7 +1748,7 @@
     },
     {
       "id": 4,
-      "prime": "26c6da",
+      "prime": "c_ocean",
       "base": [
         "B7",
         "B7",
@@ -1766,7 +1766,7 @@
     },
     {
       "id": 5,
-      "prime": "fc714a",
+      "prime": "c_blood",
       "base": [
         "Bb",
         "Bb",
@@ -1784,7 +1784,7 @@
     },
     {
       "id": 6,
-      "prime": "feec64",
+      "prime": "c__yllw",
       "base": [
         "Bc",
         "Bc",
@@ -1802,7 +1802,7 @@
     },
     {
       "id": 7,
-      "prime": "fc714a",
+      "prime": "c_blood",
       "base": [
         "Bb",
         "B7",
@@ -1818,7 +1818,7 @@
     },
     {
       "id": 8,
-      "prime": "26c6da",
+      "prime": "c_ocean",
       "base": [
         "B7",
         "B7",
@@ -1844,7 +1844,7 @@
     },
     {
       "id": 9,
-      "prime": "83c13b",
+      "prime": "c_grass",
       "base": [
         "B5",
         "B5",
@@ -1870,7 +1870,7 @@
     },
     {
       "id": 10,
-      "prime": "fca637",
+      "prime": "c__orng",
       "base": [
         "B9",
         "B9",
@@ -1888,7 +1888,7 @@
     },
     {
       "id": 11,
-      "prime": "58c4f5",
+      "prime": "c__cyan",
       "base": [
         "B3",
         "Ba",
@@ -1904,7 +1904,7 @@
     },
     {
       "id": 12,
-      "prime": "58c4f5",
+      "prime": "c__cyan",
       "base": [
         "B3",
         "Bc",
@@ -1920,7 +1920,7 @@
     },
     {
       "id": 13,
-      "prime": "fca637",
+      "prime": "c__orng",
       "base": [
         "B9",
         "B2",
@@ -1940,7 +1940,7 @@
     },
     {
       "id": 14,
-      "prime": "83c13b",
+      "prime": "c_grass",
       "base": [
         "B5",
         "B5",
@@ -1960,7 +1960,7 @@
     },
     {
       "id": 15,
-      "prime": "83c13b",
+      "prime": "c_grass",
       "base": [
         "q1",
         "q2",
@@ -1975,7 +1975,7 @@
     },
     {
       "id": 16,
-      "prime": "ec4243",
+      "prime": "c__card",
       "base": [
         "w1",
         "w2",
@@ -1990,7 +1990,7 @@
     },
     {
       "id": 17,
-      "prime": "8760c7",
+      "prime": "c___vio",
       "base": [
         "e1",
         "e2",
@@ -2005,7 +2005,7 @@
     },
     {
       "id": 18,
-      "prime": "22a8f5",
+      "prime": "c__dsky",
       "base": [
         "r1",
         "r2",
@@ -2020,7 +2020,7 @@
     },
     {
       "id": 19,
-      "prime": "8760c7",
+      "prime": "c___vio",
       "base": [
         "t1",
         "t2",
@@ -2037,7 +2037,7 @@
     },
     {
       "id": 20,
-      "prime": "83c13b",
+      "prime": "c_grass",
       "base": [
         "y1",
         "y2",
@@ -2054,7 +2054,7 @@
     },
     {
       "id": 21,
-      "prime": "fca637",
+      "prime": "c__orng",
       "base": [
         "u1",
         "u2",
@@ -2071,7 +2071,7 @@
     },
     {
       "id": 22,
-      "prime": "22a8f5",
+      "prime": "c__dsky",
       "base": [
         "i1",
         "i2",
@@ -2088,7 +2088,7 @@
     },
     {
       "id": 23,
-      "prime": "feec64",
+      "prime": "c__yllw",
       "base": [
         "o1",
         "o2",
@@ -2105,7 +2105,7 @@
     },
     {
       "id": 24,
-      "prime": "22a8f5",
+      "prime": "c__dsky",
       "base": [
         "p1",
         "p2",
@@ -2122,7 +2122,7 @@
     },
     {
       "id": 25,
-      "prime": "fca637",
+      "prime": "c__orng",
       "base": [
         "a1",
         "a2",
@@ -2139,7 +2139,7 @@
     },
     {
       "id": 26,
-      "prime": "3196f0",
+      "prime": "c_azure",
       "base": [
         "s1",
         "s2",
@@ -2156,7 +2156,7 @@
     },
     {
       "id": 27,
-      "prime": "ff8ef5",
+      "prime": "c_veron",
       "base": [
         "d1",
         "d2",
@@ -2173,7 +2173,7 @@
     },
     {
       "id": 28,
-      "prime": "feec64",
+      "prime": "c__yllw",
       "base": [
         "f1",
         "f2",
@@ -2190,7 +2190,7 @@
     },
     {
       "id": 29,
-      "prime": "31a79b",
+      "prime": "c__emer",
       "base": [
         "g1",
         "g2",
@@ -2207,7 +2207,7 @@
     },
     {
       "id": 30,
-      "prime": "f44336",
+      "prime": "c__ruby",
       "base": [
         "h1",
         "h2",
@@ -2224,7 +2224,7 @@
     },
     {
       "id": 31,
-      "prime": "ff8ef5",
+      "prime": "c_veron",
       "base": [
         "j1",
         "j2",
@@ -2241,7 +2241,7 @@
     },
     {
       "id": 32,
-      "prime": "ec4243",
+      "prime": "c__card",
       "base": [
         "k1",
         "k2",
@@ -2258,7 +2258,7 @@
     },
     {
       "id": 33,
-      "prime": "83c13b",
+      "prime": "c_grass",
       "base": [
         "l1",
         "l2",
@@ -2275,7 +2275,7 @@
     },
     {
       "id": 34,
-      "prime": "22a8f5",
+      "prime": "c__dsky",
       "base": [
         "z1",
         "z2",
@@ -2290,7 +2290,7 @@
     },
     {
       "id": 35,
-      "prime": "26c6da",
+      "prime": "c_ocean",
       "base": [
         "B7"
       ],
@@ -2300,7 +2300,7 @@
     },
     {
       "id": 36,
-      "prime": "fc714a",
+      "prime": "c_blood",
       "base": [
         "Bb"
       ],
@@ -2310,7 +2310,7 @@
     },
     {
       "id": 37,
-      "prime": "feec64",
+      "prime": "c__yllw",
       "base": [
         "Bc"
       ],
@@ -2320,7 +2320,7 @@
     },
     {
       "id": 38,
-      "prime": "83c13b",
+      "prime": "c_grass",
       "base": [
         "B5"
       ],
