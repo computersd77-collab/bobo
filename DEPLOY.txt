@@ -1,0 +1,3 @@
+Static site deployment
+=====================
+Upload the CONTENTS of this folder to your static website host. Before uploading, edit game-config.js and set WORMATE_GAME_SERVER to your game server HTTPS origin.

@@ -1,0 +1,12 @@
+{
+  "name": "wormate-2017-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Wormate 2017 static website",
+  "scripts": {
+    "start": "npx http-server . -p ${PORT:-3000} -a 0.0.0.0"
+  },
+  "dependencies": {
+    "http-server": "^14.1.1"
+  }
+}
